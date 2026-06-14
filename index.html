@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wheel of Fortune</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Wheel of Fortune</h1>
+      <p>Spin the wheel, guess letters, buy vowels, and solve the puzzle.</p>
+    </header>
+
+    <section class="game-panel">
+      <div class="wheel-card">
+        <canvas id="wheel" width="400" height="400"></canvas>
+        <button id="spinButton" class="primary">Spin Wheel</button>
+        <div id="spinResult" class="status">Value: -</div>
+      </div>
+
+      <div class="board-card">
+        <div class="score-row">
+          <div>Round: <span id="roundNumber">1</span></div>
+          <div>Bank: <span id="bankAmount">0</span></div>
+        </div>
+        <div class="puzzle-info">
+          <div class="category">Category: <span id="categoryName"></span></div>
+          <div id="puzzleBoard" class="puzzle-board"></div>
+        </div>
+
+        <div class="letter-controls">
+          <div class="control-row">
+            <button id="buyVowel" disabled>Buy Vowel (-100)</button>
+            <button id="solvePuzzle" class="secondary">Solve Puzzle</button>
+          </div>
+          <div class="letters-grid" id="lettersGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="log-panel">
+      <h2>Game Log</h2>
+      <div id="logOutput" class="log-output"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
